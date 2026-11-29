@@ -988,5 +988,206 @@
     ],
     "homepage_url": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02",
     "profile_image_url": "https://vocadb.net/Artist/PictureThumb/15"
+  },
+  {
+    "names": {
+      "en": "Katsu",
+      "ja": "カツ"
+    },
+    "owners": [
+      "Salem Wasteland"
+    ],
+    "authors": [
+      "Salem Wasteland"
+    ],
+    "variants": [
+      {
+        "id": "katsu-multiex",
+        "names": {
+          "en": "KATSU MultiEX",
+          "ja": "カツ・マルチ・エクス"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/1ckCsKdYtn-4B8pIXqluh06RrBov0fMM8/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "multipitch",
+          "multiexpression",
+          "power",
+          "soft",
+          "falsetto",
+          "kana aliases",
+          "katakana aliases",
+          "romaji encoded",
+          "male",
+          "extra phonemes",
+          "lang:ja",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-en",
+        "names": {
+          "en": "KATSU English",
+          "ja": "カツ・英語"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/14y5tpvEmjBTwmZhY5KEG5S8ZmA70H2k_/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "xsampa",
+          "multipitch",
+          "strong",
+          "power",
+          "male",
+          "glottal stops",
+          "lang:en",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-pm-ja",
+        "names": {
+          "en": "KATSU Postmortem (JP)",
+          "ja": "カツ・ポストモーテム"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/1BDtdDAejtRWYjfwHE-8oMz9L7GqGRLR7/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "monopitch",
+          "romaji encoded",
+          "hirigana aliases",
+          "screamo",
+          "extra phonemes",
+          "lang:ja",
+          "male",
+          "growl",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-pm-en",
+        "names": {
+          "en": "KATSU Postmortem (EN)",
+          "ja": "カツ・ポストモーテム"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/1Um9t2Xakbfo6Rnk7vKQkO4aqZCkHuNHh/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "xsampa",
+          "monopitch",
+          "growl",
+          "male",
+          "lang:en",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-lone-ja",
+        "names": {
+          "en": "KATSU Lonestar (JP)",
+          "ja": "カツ・ローンスター"
+        },
+        "file_url": null,
+        "download_page_url": "https://mega.nz/file/AAxTTDaS#rX3G4tmn8-jbnJVvqf6Tpqw6mJx8rw8ysy15hWlMs94",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "accented",
+          "country",
+          "romagi encoded",
+          "kana aliases",
+          "katakana aliases",
+          "lang:ja",
+          "multipitch",
+          "male",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-tokip",
+        "names": {
+          "en": "KATSU Toki Pona (β)",
+          "ja": "カツ・トキポナ"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/1lan7APjkjft953CX9oMOW4rsXiyS7LZh/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "vcv-cvvc",
+          "vcv",
+          "cvvc",
+          "monopitch",
+          "xsampa",
+          "toki pona",
+          "male",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-simple",
+        "names": {
+          "en": "KATSU Simple",
+          "ja": "カツ・シンプル"
+        },
+        "file_url": null,
+        "download_page_url": "https://mega.nz/file/hNAXEaAD#a4Wx6n7pKYMqTuPlVmt9gJhHV2o7x40YmuZx4dHF0qc",
+        "tags": [
+          "utau",
+          "openutau",
+          "cv-vcv",
+          "cv",
+          "vcv",
+          "monopitch",
+          "kana encoded",
+          "kana aliases",
+          "katakana encoded",
+          "katakana aliases",
+          "lang:ja",
+          "male",
+          "baritone"
+        ]
+      },
+      {
+        "id": "katsu-reborn",
+        "names": {
+          "en": "KATSU Reborn",
+          "ja": "カツ・レボーン"
+        },
+        "file_url": null,
+        "download_page_url": "https://mega.nz/file/0EghjQrQ#X20TmxhpgvMbjCvJ1ENVs3oB1NCMBO1IbJWSebFR3IA",
+        "tags": [
+          "utau",
+          "openutau",
+          "vcv",
+          "multiexpression",
+          "solid",
+          "growl",
+          "falsetto",
+          "multipitch",
+          "romaji encoded",
+          "kana aliases",
+          "katakana aliases",
+          "male",
+          "lang:ja",
+          "baritone"
+        ]
+      }
+    ],
+    "id": "katsu",
+    "homepage_url": "https://utau.felinewasteland.com/vb/katsu",
+    "profile_image_url": "https://utau.felinewasteland.com/vb/images/icon_multiex.png"
   }
 ]
