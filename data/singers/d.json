@@ -127,5 +127,53 @@
     "id": "dillyloid",
     "homepage_url": "https://utau.fandom.com/wiki/Dillyloid",
     "profile_image_url": "https://i.imgur.com/7Vfo63Y.png"
+  },
+  {
+    "authors": [
+      "Jorge Torres Sayavedra",
+      "Rouss Black"
+    ],
+    "homepage_url": "https://muse.ai/s/daren-official-website-lz6xuxnxlxg1nhx0/qtLJPF30VCgeX4QokKJrOWCQ2-Txy-FUXRip82KkL-Y",
+    "id": "daren",
+    "names": {
+      "en": "Daren"
+    },
+    "owners": [
+      "Jorge Torres Sayavedra"
+    ],
+    "variants": [
+      {
+        "download_page_url": "https://www.mediafire.com/file/iryhtzgmhsjf4ci/DAREN_JAP_OU.zip/file",
+        "file_url": null,
+        "id": "daren-darenjpou",
+        "names": {
+          "en": "DarenJPOU"
+        },
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "multipitch",
+          "male",
+          "free",
+          "lang:ja"
+        ]
+      },
+      {
+        "download_page_url": "https://www.mediafire.com/file/aiy804dwpby5xzr/DAREN_BETA.zip/file",
+        "file_url": null,
+        "id": "daren-vocaloid-beta",
+        "names": {
+          "en": "Daren Vocaloid Beta"
+        },
+        "tags": [
+          "vocaloid",
+          "vccv",
+          "male",
+          "free",
+          "lang:es"
+        ]
+      }
+    ]
   }
 ]
