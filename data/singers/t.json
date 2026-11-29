@@ -230,5 +230,62 @@
     ],
     "homepage_url": "https://drive.google.com/drive/folders/1JVmxSqyR09PoowWwC7IVh0vheSrQjOk4",
     "profile_image_url": "https://vocadb.net/Artist/Picture/167836?v=10"
+  },
+  {
+    "names": {
+      "en": "Tsukajima Yanagi",
+      "ja": "塚島柳"
+    },
+    "owners": [
+      "MINTLEAF-P"
+    ],
+    "authors": [
+      "MINTLEAF-P"
+    ],
+    "variants": [
+      {
+        "id": "tsukajima-yanagi-act3",
+        "names": {
+          "en": "Tsukajima Yanagi CV ACT3",
+          "ja": "塚島柳 CV ACT3"
+        },
+        "file_url": null,
+        "download_page_url": "https://www.mediafire.com/file/vgk1wh69eegztaq/Tsukajima_Yanagi_ACT3.zip/file",
+        "tags": [
+          "utau",
+          "monopitch"
+        ]
+      },
+      {
+        "id": "tsukajima-yanagi-act1",
+        "names": {
+          "en": "Tsukajima Yanagi -REGULAR- CV",
+          "ja": "塚島柳 -REGULAR- CV"
+        },
+        "file_url": null,
+        "download_page_url": "https://www.mediafire.com/file/0693o2meevcpruu/Tsukajima_Yanagi_-REGULAR-_ACT1.zip/file",
+        "tags": [
+          "utau",
+          "monopitch"
+        ]
+      },
+      {
+        "id": "tsukajima-yanagi-supeshi",
+        "names": {
+          "en": "Tsukajima Yanagi -SUPESHI- CV",
+          "ja": "塚島柳 -SUPESHI- CV"
+        },
+        "file_url": null,
+        "download_page_url": null,
+        "tags": [
+          "utau",
+          "monopitch",
+          "deprecated"
+        ]
+      }
+    ],
+    "id": "tsukajima-yanagi",
+    "homepage_url": "https://sites.google.com/view/mintleafloid/tsukajima-yanagi",
+    "profile_image_url": "https://i.postimg.cc/D0Gg7Qk2/Yanaicon.png"
   }
 ]
