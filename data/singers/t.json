@@ -287,5 +287,46 @@
     "id": "tsukajima-yanagi",
     "homepage_url": "https://sites.google.com/view/mintleafloid/tsukajima-yanagi",
     "profile_image_url": "https://i.postimg.cc/D0Gg7Qk2/Yanaicon.png"
+  },
+  {
+    "names": {
+      "en": "Toshimi",
+      "ja": "プロフィール"
+    },
+    "owners": [
+      "Salem Wasteland"
+    ],
+    "authors": [
+      "choir-esq"
+    ],
+    "variants": [
+      {
+        "id": "toshimi-rp",
+        "names": {
+          "en": "TOSHIMI Repent",
+          "ja": "トシミ・レーペント"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/file/d/1aNjFZsSy2aujjaAJBK9xM_KRsM4S_3yW/view?usp=sharing",
+        "tags": [
+          "utau",
+          "openutau",
+          "cvvc",
+          "multipitch",
+          "multiexpression",
+          "whisper",
+          "romaji encoded",
+          "kana aliases",
+          "katakana aliases",
+          "romaji aliases",
+          "androgynous",
+          "lang:jp",
+          "tenor"
+        ]
+      }
+    ],
+    "id": "toshimi",
+    "homepage_url": "https://utau.felinewasteland.com/vb/toshimi",
+    "profile_image_url": "https://utau.felinewasteland.com/vb/images/icon_repent.png"
   }
 ]
