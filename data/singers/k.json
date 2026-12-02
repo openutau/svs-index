@@ -1189,5 +1189,58 @@
     "id": "katsu",
     "homepage_url": "https://utau.felinewasteland.com/vb/katsu",
     "profile_image_url": "https://utau.felinewasteland.com/vb/images/icon_multiex.png"
+  },
+  {
+    "names": {
+      "en": "Kenne Matsu",
+      "ja": "謙音まつ"
+    },
+    "owners": [
+      "kana. べ！"
+    ],
+    "authors": [
+      "kana. べ！"
+    ],
+    "variants": [
+      {
+        "id": "kenne-matsu-cvvc",
+        "names": {
+          "en": "Kenne Matsu CVVC",
+          "ja": "謙音まつ CVVC"
+        },
+        "file_url": null,
+        "download_page_url": "https://bowlroll.net/file/358379",
+        "tags": [
+          "CVVC"
+        ]
+      },
+      {
+        "id": "kenne-matsu-cvvc-alt",
+        "names": {
+          "en": "Kenne Matsu CVVC (ALT)",
+          "ja": "謙音まつ CVVC (ALT)"
+        },
+        "file_url": null,
+        "download_page_url": "https://bowlroll.net/file/358381",
+        "tags": [
+          "CVVC"
+        ]
+      },
+      {
+        "id": "kenne-matsu-cv-eng",
+        "names": {
+          "en": "Kenne Matsu C+V ENG",
+          "ja": "謙音まつ C+V ENG"
+        },
+        "file_url": null,
+        "download_page_url": "https://bowlroll.net/file/359477",
+        "tags": [
+          "C+V ENG"
+        ]
+      }
+    ],
+    "id": "kenne-matsu",
+    "homepage_url": "https://vocadb.net/Ar/194478",
+    "profile_image_url": "https://static.vocadb.net/img/Artist/mainOrig/194478.png"
   }
 ]
