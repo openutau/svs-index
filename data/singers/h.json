@@ -272,23 +272,39 @@
     ],
     "variants": [
       {
-        "id": "hinaya-nurune-cvvc",
+        "id": "hinaya-nurune-vcv",
         "names": {
           "en": "Hinaya Nurune CVVC",
           "ja": "ひなやぬる音 CVVC"
         },
-        "file_url": "https://www.mediafire.com/file/mj2k9ylyb4uau40/Hinaya_Nurune_CVVC.zip/file",
+        "file_url": "http://www.mediafire.com/file/mj2k9ylyb4uau40/Hinaya_Nurune_CVVC.zip/file",
         "download_page_url": null,
         "tags": [
           "utau",
-          "openutau",
+          "lang:ja",
+          "male",
+          "x-sampa",
+          "cvvc"
+        ]
+      },
+      {
+        "id": "hinaya-nurune-eng",
+        "names": {
+          "en": "Hinaya Nurune GrayGlish",
+          "ja": "ひなやぬる音 GrayGlish"
+        },
+        "file_url": "https://www.mediafire.com/file/95x29bwabzc3bdh/Hinaya_Nurune_ENG.zip/file",
+        "download_page_url": null,
+        "tags": [
+          "utau",
+          "lang:en",
           "cvvc",
           "male",
-          "multipitch",
-          "lang:ja"
+          "x-sampa"
         ]
       }
     ],
+    "homepage_url": "https://assbackwardsp.wixsite.com/utaubackwards",
     "profile_image_url": "https://static.wixstatic.com/media/99456a_a2d84efd8311406d92c6e28c2902203d~mv2.png/v1/crop/x_1598,y_68,w_690,h_690/fill/w_232,h_232,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Hinaya%20Nurune%20Reference%20Sheet.png"
   },
   {
