@@ -957,5 +957,59 @@
     ],
     "id": "milk-xeph",
     "homepage_url": "https://xepheris.wixsite.com/milk"
+  },
+  {
+    "names": {
+      "en": "Mélaris",
+      "ja": "メラリス",
+      "fr": "Mélaris"
+    },
+    "owners": [
+      "Quoise"
+    ],
+    "authors": [
+      "Quoise"
+    ],
+    "variants": [
+      {
+        "id": "melaris-ja",
+        "names": {
+          "en": "Mélaris Japanese CVVC",
+          "ja": "メラリス CVVC",
+          "fr": "Mélaris Japonais CVVC"
+        },
+        "file_url": null,
+        "download_page_url": null,
+        "tags": [
+          "utau",
+          "lang:ja",
+          "openutau",
+          "cvvc",
+          "bipitch",
+          "monopitch"
+        ]
+      },
+      {
+        "id": "melaris-fr",
+        "names": {
+          "en": "Mélaris French CVVC",
+          "ja": "メラリス フランス語 CVVC",
+          "fr": "Mélaris Français CVVC"
+        },
+        "file_url": null,
+        "download_page_url": null,
+        "tags": [
+          "utau",
+          "lang:fr",
+          "openutau",
+          "cvvc",
+          "bipitch",
+          "monopitch"
+        ]
+      }
+    ],
+    "id": "melaris",
+    "homepage_url": "https://quoise.nekoweb.org/",
+    "profile_image_url": "https://file.garden/ayAQt7EEPdO5ADW4/Voixi/Melaris/icon500.png"
   }
 ]
