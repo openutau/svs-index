@@ -344,5 +344,52 @@
     ],
     "homepage_url": "https://www.ssw.co.jp/products/vocal/gachapoid/",
     "profile_image_url": "https://vocadb.net/Artist/PictureThumb/247"
+  },
+  {
+    "names": {
+      "en": "GAYLORD",
+      "ja": "ゲイロード"
+    },
+    "owners": [
+      "footlongdingledong"
+    ],
+    "authors": [
+      "footlongdingledong"
+    ],
+    "variants": [
+      {
+        "id": "gaylord-base",
+        "names": {
+          "en": "GAYLORD",
+          "ja": "ゲイロード"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/drive/folders/1EYDywga7w1khSi1ilawkA7siRFNfyVPm",
+        "tags": [
+          "utau",
+          "lang:en",
+          "lang:ja",
+          "c+v"
+        ]
+      },
+      {
+        "id": "gaylord-dipthong",
+        "names": {
+          "en": "GAYLORD DIPTHONG",
+          "ja": "ゲイロード二重母音"
+        },
+        "file_url": null,
+        "download_page_url": "https://drive.google.com/drive/folders/1EYDywga7w1khSi1ilawkA7siRFNfyVPm",
+        "tags": [
+          "utau",
+          "lang:en",
+          "lang:ja",
+          "cvc",
+          "c+v"
+        ]
+      }
+    ],
+    "id": "gaylord",
+    "profile_image_url": "https://static.vocadb.net/img/Artist/mainOrig/189106-0.png"
   }
 ]
