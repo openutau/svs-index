@@ -44,7 +44,7 @@
         "mirrors": [
           {
             "url": "https://github.com/styisme/OpenUtau-AiPlugin/releases/download/v1.1.0/openutau-ai-1.1.0.oudep",
-            "hash": "sha256:c537d7087168b1339fb2d068c12b2679f07a7f5fbb80da89b27b6f8ba85ab2db"
+            "hash": "sha256:39997f751ff6e60203cf25560cdf1951b2a01e175f49d980354f709582d6f27b"
           }
         ]
       }
