@@ -40,11 +40,11 @@
     ],
     "versions": [
       {
-        "version": "1.2.0",
+        "version": "1.3.0",
         "mirrors": [
           {
-            "url": "https://github.com/styisme/OpenUtau-AiPlugin/releases/download/v1.2.0/openutau-ai-1.2.0.oudep",
-            "hash": "sha256:8f3fbc6e255c9d3a333b773a3e7dcd90d9ac638410e2c9f85ceef9307f8963e3"
+            "url": "https://github.com/styisme/OpenUtau-AiPlugin/releases/download/v1.3.0/openutau-ai-1.3.0.oudep",
+            "hash": "sha256:89d106cfe15a730caafea31dd9426338baf320e7e4cdea415573f13925079709"
           }
         ]
       }
