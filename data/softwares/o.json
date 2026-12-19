@@ -24,6 +24,33 @@
     ]
   },
   {
+    "id": "openutau-ai",
+    "names": {
+      "en": "OpenUtau AI assistant",
+      "zh": "OpenUtau AI 助手"
+    },
+    "category": "host_extension",
+    "developers": [
+      "styisme"
+    ],
+    "homepage_url": "https://github.com/styisme/OpenUtau-AiPlugin",
+    "download_page_url": "https://github.com/styisme/OpenUtau-AiPlugin/releases",
+    "tags": [
+      "openutau"
+    ],
+    "versions": [
+      {
+        "version": "1.4.0",
+        "mirrors": [
+          {
+            "url": "https://github.com/styisme/OpenUtau-AiPlugin/releases/download/v1.4.0/openutau-ai-1.4.0.oudep",
+            "hash": "sha256:25b5d4ef54a2812e3c7020844009a8bad1ed9fb2a2abd154f4419eec7c60fedf"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "openutau-mobile",
     "names": {
       "en": "OpenUtau mobile"
